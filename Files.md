@@ -4,7 +4,7 @@ File: `./eondata/projects/projects.txt`
 Row structure: id name created_at updated_at
 
 ### Entry
-Files: `./eondata/entries/<year>/<month>/<date>.txt`
+Files: `./eondata/entries/<year>/<month>.txt`
 
 Row structure: id date weekday project_id start_time end_time minutes description created_at updated_at
 
