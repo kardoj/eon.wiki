@@ -1,7 +1,7 @@
 ### Project
 File: `./eondata/projects/projects.txt`
 
-Row structure: id name created_at updated_at
+Row structure: id name use_count created_at updated_at
 
 ### Entry
 Files: `./eondata/entries/<year>/<month>.txt`
